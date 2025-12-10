@@ -1,0 +1,28 @@
+*{
+    margin:10px;
+    padding:0;
+    box-sizing: border-box;
+}
+body{
+    font-family: "Roboto", sans-serif;
+}
+h1{
+    margin-bottom: 10px;
+    margin-top: 20px;
+}
+.subtext{
+    text-decoration: underline;
+    font-weight: italic;
+    text-align: center;
+    color:azure;
+}
+#main-para{
+    line-height: 1.7;
+    font-size: 24px;
+}
+img{
+    border-radius: 25px;
+}
+nav ul{
+    display: flex;
+}
